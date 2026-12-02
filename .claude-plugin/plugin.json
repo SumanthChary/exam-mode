@@ -1,0 +1,24 @@
+{
+  "name": "exam-mode",
+  "version": "1.0.0",
+  "description": "Exam-ready answers the way Indian university examiners mark them: 2/5/10-mark formats, drawable diagrams, difference tables, viva prep, revision sheets, and PYQ important-question ranking.",
+  "author": {
+    "name": "Sumanth Chary",
+    "email": "hello@sumanthdev.me",
+    "url": "https://github.com/SumanthChary"
+  },
+  "homepage": "https://github.com/SumanthChary/exam-mode",
+  "repository": "https://github.com/SumanthChary/exam-mode",
+  "license": "MIT",
+  "keywords": [
+    "exam",
+    "students",
+    "btech",
+    "jntu",
+    "study",
+    "education",
+    "india",
+    "viva",
+    "skills"
+  ]
+}

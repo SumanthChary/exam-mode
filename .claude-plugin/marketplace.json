@@ -1,0 +1,15 @@
+{
+  "name": "exam-mode",
+  "owner": {
+    "name": "Sumanth Chary",
+    "email": "hello@sumanthdev.me"
+  },
+  "plugins": [
+    {
+      "name": "exam-mode",
+      "source": "./",
+      "description": "Exam-ready answers the way Indian university examiners mark them: 2/5/10-mark formats, drawable diagrams, difference tables, viva prep, revision sheets, and PYQ important-question ranking.",
+      "version": "1.0.0"
+    }
+  ]
+}
